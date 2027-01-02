@@ -25,12 +25,12 @@ author:
   # Biographic information
   avatar           : "profile.png"
   name             : "Junteng Liu"
-  pronouns         : # example: "she/her"  
+  pronouns         : # example: "she/her"
   bio              : "First-year PhD candidate at the HKUST NLP Group (Hong Kong University of Science and Technology), supervised by Professor Junxian He."
   location         : "Hong Kong"
   employer         : "HKUST NLP Group"
   uri              : # URL
-  email            : "jliugi@connect.ust.hk" 
+  email            : "jliugi@connect.ust.hk"
 
   # Academic websites
   academia         : # URL
@@ -51,8 +51,8 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "Vicent0205"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  kaggle           : # Username
+  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")
 
   # Social media
   artstation       : # Username
@@ -86,7 +86,7 @@ publication_category:
   books:
     title: 'Books'
   manuscripts:
-    title: 'Journal Articles'    
+    title: 'Journal Articles'
   preprints:
     title: 'Preprints'
   conferences:
@@ -100,31 +100,31 @@ future                   : true
 read_more                : "disabled" # if enabled, adds "Read more" links to excerpts
 talkmap_link             : false      #change to true to add link to talkmap on talks page
 comments:
-  provider               : # false (default), \"disqus\", \"discourse\", \"facebook\", \"google-plus\", \"staticman\", \"custom\"
+  provider               : false # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "custom"
   disqus:
     shortname            :
   discourse:
-    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
+    server               : 
   facebook:
     appid:
-    num_posts            : # 5 (default)
-    colorscheme          : # \"light\" (default), \"dark\"
+    num_posts            :
+    colorscheme          : "light"
 staticman:
   allowedFields          : ['name', 'email', 'url', 'message']
-  branch                 : \"gh-pages\" # \"master\", \"gh-pages\"
-  commitMessage          : \"New comment.\"
+  branch                 : "gh-pages" # "master", "gh-pages"
+  commitMessage          : "New comment."
   filename               : comment-{@timestamp}
-  format                 : \"yml\"
+  format                 : "yml"
   moderation             : true
-  path                   : \"_data/comments/{options.slug}\"
+  path                   : "_data/comments/{options.slug}"
   requiredFields         : ['name', 'email', 'message']
   transforms:
-    email                : \"md5\"
+    email                : "md5"
   generatedFields:
     date:
-      type               : \"date\"
+      type               : "date"
       options:
-        format           : \"iso8601\" # \"iso8601\" (default), \"timestamp-seconds\", \"timestamp-milliseconds\"
+        format           : "iso8601" # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
 atom_feed:
   hide                   : false     # change to true to hide the RSS feed in the footer
   path                   : # blank (default) uses feed.xml
@@ -139,7 +139,7 @@ yandex_site_verification :
 
 # Social Sharing
 twitter:
-  username               : \"junteng88716710\"
+  username               : "junteng88716710"
 facebook:
   username               :
   app_id                 :
@@ -156,7 +156,7 @@ social:
 
 # Analytics
 analytics:
-  provider               :  \"false\" # false (default), \"google\", \"google-universal\", \"google-analytics-4\", \"custom\"
+  provider               : "false" # false (default), "google", "google-universal", "google-analytics-4", "custom"
   google:
     tracking_id          :
 
@@ -167,8 +167,8 @@ include:
   - _pages
   - files
 exclude:
-  - \"*.sublime-project\"
-  - \"*.sublime-workspace\"
+  - "*.sublime-project"
+  - "*.sublime-workspace"
   - .asset-cache
   - .bundle
   - .github
@@ -196,15 +196,14 @@ exclude:
 keep_files:
   - .git
   - .svn
-encoding: \"utf-8\"
-markdown_ext: \"markdown,mkdown,mkdn,mkd,md\"
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
 # Conversion
 markdown: kramdown
 highlighter: rouge
 lsi: false
-excerpt_separator: \"\\n\\n\"
 incremental: false
 
 
@@ -241,7 +240,7 @@ collections:
 defaults:
   # _posts
   - scope:
-      path: \"\"
+      path: ""
       type: posts
     values:
       layout: single
@@ -252,14 +251,14 @@ defaults:
       related: true
   # _pages
   - scope:
-      path: \"\"
+      path: ""
       type: pages
     values:
       layout: single
       author_profile: true
   # _teaching
   - scope:
-      path: \"\"
+      path: ""
       type: teaching
     values:
       layout: single
@@ -268,7 +267,7 @@ defaults:
       comments: true
   # _publications
   - scope:
-      path: \"\"
+      path: ""
       type: publications
     values:
       layout: single
@@ -277,7 +276,7 @@ defaults:
       comments: true
   # _portfolio
   - scope:
-      path: \"\"
+      path: ""
       type: portfolio
     values:
       layout: single
@@ -286,7 +285,7 @@ defaults:
       comment: true
   # _talks
   - scope:
-      path: \"\"
+      path: ""
       type: talks
     values:
       layout: talk
@@ -359,6 +358,8 @@ tag_archive:
 # - https://jch.penibelst.de/
 compress_html:
   clippings: all
-  comments: [\"<!--\", \" -->\"]
+  comments:
+    - <!--
+    - -->
   ignore:
     envs: development
